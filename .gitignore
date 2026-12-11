@@ -1,0 +1,8 @@
+node_modules/
+cache/
+dist/
+olb.config.json
+.opencode/
+.DS_Store
+plan.md
+HALLAZGOS.md
